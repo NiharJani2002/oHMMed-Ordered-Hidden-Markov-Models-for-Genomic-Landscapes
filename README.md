@@ -2,8 +2,8 @@
 
 **A complete PyTorch implementation of Vogl et al. (2024), plus 5 original extensions By Nihar Mahesh Jani**
 
-> *"oHMMed: Ordered hidden Markov models with continuous emissions for genomic analysis"*
-> — Vogl, Futschik, Orozco-terWengel (2024)
+> *"Inference of genomic landscapes using ordered Hidden Markov Models with emission densities (oHMMed)"*
+> — Claus Vogl, Mariia Karapetiants, Burçin Yıldırım, Hrönn Kjartansdóttir, Carolin Kosiol, Juraj Bergman, Michal Majka, and Lynette Caitlin Mikula. (2024)
 
 **Author: Nihar Mahesh Jani** ·
 
