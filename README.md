@@ -332,8 +332,8 @@ If you use this code or build on it, please cite both the original paper and thi
 
 **Original paper:**
 ```
-Vogl, C., Futschik, A., & Orozco-terWengel, P. (2024).
-oHMMed: Ordered hidden Markov models with continuous emissions for genomic analysis.
+Claus Vogl, Mariia Karapetiants, Burçin Yıldırım, Hrönn Kjartansdóttir, Carolin Kosiol, Juraj Bergman, Michal Majka, and Lynette Caitlin Mikula. (2024).
+Inference of genomic landscapes using ordered Hidden Markov Models with emission densities (oHMMed).
 ```
 
 **This PyTorch implementation + extensions:**
